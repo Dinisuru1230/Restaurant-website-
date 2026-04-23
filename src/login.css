@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ececec;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-wrapper {
+  width: 100%;
+  max-width: 1400px;
+}
+
+.auth-page {
+  width: 100%;
+  min-height: 100vh;
+  display: none;
+  grid-template-columns: 1.15fr 1fr;
+  background: #efefef;
+}
+
+.auth-page.active {
+  display: grid;
+}
+
+.sign-in-page {
+  grid-template-columns: 1fr 1.15fr;
+}
+
+.form-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 24px;
+  background: #efefef;
+}
+
+.form-box {
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+
+.logo-circle {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #f7f7f7;
+  border: 2px solid #dadada;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-circle img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #000;
+  margin-bottom: 28px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+input {
+  width: 100%;
+  height: 58px;
+  border: none;
+  outline: none;
+  border-radius: 18px;
+  background: #d5d5d5;
+  padding: 0 18px;
+  font-size: 1rem;
+  color: #333;
+}
+
+input::placeholder {
+  color: #5a5a5a;
+}
+
+.forgot-link,
+.switch-link {
+  color: #111;
+  font-size: 0.95rem;
+  text-decoration: underline;
+}
+
+.forgot-link {
+  display: inline-block;
+  margin-top: -8px;
+  margin-bottom: -4px;
+}
+
+.main-btn {
+  width: 170px;
+  height: 54px;
+  margin: 0 auto;
+  border: none;
+  border-radius: 18px;
+  background: #000;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.main-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.switch-link {
+  display: inline-block;
+  margin-top: 34px;
+}
+
+.image-side {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pizza-bg {
+  background-image: url('Assessts/p (14).jpg');
+}
+
+.rice-bg {
+  background-image: url('Assessts/p (1).jpg');
+}

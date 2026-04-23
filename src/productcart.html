@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>product details</title>
+    <link rel="stylesheet" href="productcart.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-circle">
+                <img src="Assessts/logo.jpg" alt="logo">
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <div class="login-link">
+            <a href="login.html">Log in</a>
+        </div>
+    </header>
+    <section class="product-details">
+        <h1>Classic Chicken Burger</h1>
+
+        <div class="details-container">
+        <div class="image-box">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80" alt="Classic Chicken Burger">
+        </div>
+
+        <div class="content-box">
+            <h2>Classic Chicken Burger</h2>
+            <h3>59$</h3>
+
+            <div class="info-block">
+            <h4>Description</h4>
+            <p>
+                A juicy grilled chicken burger made with a crispy chicken patty, fresh
+                lettuce, tomatoes, and creamy mayonnaise, served in a soft toasted bun.
+                Perfect for a delicious and satisfying meal.
+            </p>
+            </div>
+
+            <div class="info-block">
+            <h4>Ingredients</h4>
+            <p>
+                Chicken patty, Burger bun, Lettuce, Tomato, Cheese slice,
+                Mayonnaise, Ketchup
+            </p>
+            </div>
+
+            <div class="bottom-row">
+            <div class="qty-box">
+                <span>Qty</span>
+
+                <div class="quantity-control">
+                <input type="number" id="qty" value="1" min="1">
+                <div class="qty-buttons">
+                    <button type="button" id="increase">+</button>
+                    <button type="button" id="decrease">−</button>
+                </div>
+                </div>
+            </div>
+
+            <button class="order-btn">Order Now</button>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- Social -->
+            <div class="footer-col">
+                <h4>Social Media</h4>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+
+            <!-- Shop -->
+            <div class="footer-col">
+                <h4>SHOP</h4>
+                <p>Products</p>
+                <p>Overview</p>
+                <p>Pricing</p>
+                <p>Releases</p>
+            </div>
+
+            <!-- Company -->
+            <div class="footer-col">
+                <h4>COMPANY</h4>
+                <p>About Us</p>
+                <p>Contact</p>
+                <p>News</p>
+                <p>Support</p>
+            </div>
+
+            <!-- Email -->
+            <div class="footer-col">
+                <h4>STAY UP TO DATE</h4>
+
+                <div class="email-box">
+                    <input type="text" placeholder="Enter your email">
+                    <button>SUBMIT</button>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+    <script src="home.js"></script>
+</body>
+
+</html>

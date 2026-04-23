@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css" />
+</head>
+
+<body>
+    <div class="auth-wrapper">
+
+        <!-- SIGN UP PAGE -->
+        <div class="auth-page sign-up-page" id="signUpPage">
+            <div class="form-side">
+                <div class="form-box">
+                    <div class="logo-circle">
+                        <img src="Assessts/logo.jpg">
+                    </div>
+
+                    <h1>SIGN UP</h1>
+
+                    <form>
+                        <input type="text" placeholder="Name" required />
+                        <input type="email" placeholder="Email Address" required />
+                        <input type="password" placeholder="Password" required />
+
+                        <button type="submit" class="main-btn">SIGN UP</button>
+                    </form>
+
+                    <a href="#" class="switch-link" id="goToSignInFromUp">Sign in</a>
+                </div>
+            </div>
+
+            <div class="image-side pizza-bg"></div>
+        </div>
+
+        <!-- SIGN IN PAGE -->
+        <div class="auth-page sign-in-page active" id="signInPage">
+            <div class="image-side rice-bg"></div>
+
+            <div class="form-side">
+                <div class="form-box">
+                    <div class="logo-circle">
+                        <img src="Assessts/logo.jpg" alt="Burger Icon">
+                    </div>
+
+                    <h1>SIGN IN</h1>
+
+                    <form>
+                        <input type="email" placeholder="Email Address" required />
+                        <input type="password" placeholder="Password" required />
+
+                        <a href="#" class="forgot-link">Forgot Password?</a>
+
+                        <button type="submit" class="main-btn">SIGN IN</button>
+                    </form>
+
+                    <a href="#" class="switch-link" id="goToSignUpFromIn">Sign up</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>

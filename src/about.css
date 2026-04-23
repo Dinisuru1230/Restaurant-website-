@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #ececec;
+  color: #111;
+}
+
+.navbar {
+  width: 100%;
+  background: #dedede;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 22px;
+  border-bottom: 1px solid #bdbdbd;
+  flex-wrap: wrap;
+}
+
+.logo-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f7f7f7;
+}
+
+.logo-circle img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  display: flex;
+  gap: 38px;
+  flex-wrap: wrap;
+
+}
+
+.nav-links a,
+.login-link a {
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+}
+
+.about-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 70px;
+  padding: 32px 42px 40px;
+  align-items: start;
+}
+
+.about-left h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 34px;
+  text-transform: capitalize;
+}
+
+.about-block {
+  margin-bottom: 42px;
+  max-width: 680px;
+}
+
+.about-block h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.about-block p {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #222;
+  max-width: 640px;
+}
+
+.about-right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 34px 34px;
+  padding-top: 10px;
+}
+
+.image-card {
+  width: 100%;
+  height: 270px;
+  border-radius: 34px;
+  overflow: hidden;
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* footer start*/
+.footer {
+  background: #000000;
+  color: white;
+  padding: 40px 60px;
+  margin-top: 30px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+}
+
+.footer-col p {
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.email-box {
+  display: flex;
+  margin-top: 10px;
+}
+
+.email-box input {
+  padding: 10px;
+  border: 1px solid #555;
+  background: transparent;
+  color: white;
+  outline: none;
+  width: 180px;
+}
+
+.email-box button {
+  background: #aaa;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
